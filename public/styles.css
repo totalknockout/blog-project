@@ -1,0 +1,171 @@
+/* RESET + BASE */
+body {
+  background: rgb(0, 213, 255) !important;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Georgia, "Times New Roman", serif;
+  background-color: #f9f9f9;
+  color: #222;
+  line-height: 1.7;
+}
+
+/* HEADER */
+header {
+  background: #ffffff;
+  border-bottom: 1px solid #ddd;
+  padding: 2.5rem 1rem;
+  text-align: center;
+}
+
+header h1 {
+  font-size: 2.6rem;
+  margin-bottom: 0.5rem;
+}
+
+header p {
+  color: #666;
+  font-size: 1.1rem;
+}
+
+/* MAIN LAYOUT */
+main {
+  max-width: 750px;
+  margin: 2.5rem auto;
+  padding: 0 1rem;
+}
+
+/* CREATE POST */
+.new-post {
+  background: #ffffff;
+  padding: 1.8rem;
+  margin-bottom: 3rem;
+  border-radius: 10px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.06);
+}
+
+.new-post h2 {
+  margin-bottom: 1rem;
+  font-size: 1.6rem;
+}
+
+.new-post input,
+.new-post textarea {
+  width: 100%;
+  padding: 0.75rem;
+  margin-bottom: 1rem;
+  font-size: 1rem;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-family: inherit;
+}
+
+.new-post textarea {
+  min-height: 140px;
+  resize: vertical;
+}
+
+.new-post button {
+  background: #111;
+  color: #fff;
+  border: none;
+  padding: 0.6rem 1.4rem;
+  border-radius: 6px;
+  font-size: 0.95rem;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.new-post button:hover {
+  background: #333;
+}
+
+/* POSTS */
+.posts {
+  display: flex;
+  flex-direction: column;
+  gap: 2.5rem;
+}
+
+.post {
+  background: #ffffff;
+  padding: 2rem;
+  border-radius: 10px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.06);
+}
+
+.post h3 {
+  font-size: 1.8rem;
+  margin-bottom: 0.3rem;
+}
+
+.post small {
+  display: block;
+  color: #888;
+  margin-bottom: 1.2rem;
+}
+
+.post p {
+  font-size: 1.05rem;
+  margin-bottom: 1.5rem;
+}
+
+/* ACTIONS */
+.actions {
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+}
+
+.actions a {
+  text-decoration: none;
+  color: #0066cc;
+  font-size: 0.95rem;
+}
+
+.actions a:hover {
+  text-decoration: underline;
+}
+
+.actions form {
+  display: inline;
+}
+
+.actions button {
+  background: #c0392b;
+  border: none;
+  color: #fff;
+  padding: 0.4rem 0.9rem;
+  font-size: 0.85rem;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.actions button:hover {
+  background: #a93226;
+}
+
+/* FOOTER */
+footer {
+  text-align: center;
+  padding: 2rem 1rem;
+  color: #777;
+  font-size: 0.9rem;
+}
+
+/* MOBILE */
+@media (max-width: 600px) {
+  header h1 {
+    font-size: 2.1rem;
+  }
+
+  .post h3 {
+    font-size: 1.5rem;
+  }
+}
